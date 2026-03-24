@@ -74,6 +74,7 @@ CSV_CONFIG = {
 
 STACK_CONFIG = {
     "react-native": {"file": "stacks/react-native.csv"},
+    "threejs": "data/stacks/threejs.csv",
 }
 
 # Common columns for all stacks
